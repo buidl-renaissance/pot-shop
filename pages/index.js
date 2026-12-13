@@ -120,9 +120,9 @@ const HeroTitle = styled.h1`
 
 const HeroLine = styled.p`
   margin: 16px 0 0;
-  max-width: 36ch;
-  font-size: 1.15rem;
-  line-height: 1.4;
+  max-width: 28rem;
+  font-size: 1.2rem;
+  line-height: 1.35;
 `;
 
 const Wrap = styled.div`
@@ -302,6 +302,7 @@ const Address = styled.address`
   font-style: normal;
   font-size: 1.15rem;
   line-height: 1.5;
+  overflow-wrap: anywhere;
 
   a {
     color: #8f4e32;
@@ -424,7 +425,11 @@ export default function Home() {
         <HeroCopy>
           <Eyebrow>Russell Industrial Center · Building 2 · 2-211A</Eyebrow>
           <HeroTitle>Detroit Pot Shop</HeroTitle>
-          <HeroLine>Ceramic artist and art educator. Sydni Oliver.</HeroLine>
+          <HeroLine>
+            Ceramic artist and art educator.
+            <br />
+            Sydni Oliver
+          </HeroLine>
         </HeroCopy>
       </Hero>
       <Wrap>
